@@ -1,4 +1,4 @@
-# Búsqueda de casa — 31 de diciembre de 2026
+# Búsqueda de casa — 1 de enero de 2027
 
 > **Filtro duro:** Renta ≤ **$60,000 MXN/mes** con mantenimiento · Casa independiente o en condominio
 > **Colonias:** Del Valle Sur · La Florida · Del Carmen Coyoacán · Romero de Terreros · Narvarte Poniente · Pedregal de San Francisco · Acacias · San Ángel Inn · Las Águilas · San Jerónimo Lídice · Pedregal de San Ángel · San Ángel
@@ -100,4 +100,4 @@
 
 ---
 
-*Generado automáticamente · 2026-12-31 20:19 UTC*
+*Generado automáticamente · 2027-01-01 20:37 UTC*
